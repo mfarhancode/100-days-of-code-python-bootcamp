@@ -101,7 +101,7 @@ This repository contains my daily code and projects from **[100 Days of Code: Th
 * **Day 77:** [Computation with NumPy and N-Dimensional Arrays](./day_77_computation_with_numpy)
 * **Day 78:** [Linear Regression and Data Visualisation with Seaborn](./day_78_seaborn_and_linear_regression)
 * **Day 79:** [Analysing the Nobel Prize with Plotly, Matplotlib & Seaborn](./day_79_nobel_prize_analysis)
-
+* **Day 80:** [The Tragic Discovery of Handwashing: t-Tests & Distributions](./day_80_dr_semmelweis_analysis)
 
 ### Professional
 
