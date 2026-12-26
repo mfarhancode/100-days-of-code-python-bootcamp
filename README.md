@@ -102,6 +102,7 @@ This repository contains my daily code and projects from **[100 Days of Code: Th
 * **Day 78:** [Linear Regression and Data Visualisation with Seaborn](./day_78_seaborn_and_linear_regression)
 * **Day 79:** [Analysing the Nobel Prize with Plotly, Matplotlib & Seaborn](./day_79_nobel_prize_analysis)
 * **Day 80:** [The Tragic Discovery of Handwashing: t-Tests & Distributions](./day_80_dr_semmelweis_analysis)
+* **Day 81:** [Predict House Prices](./day_81_multivariable_regression)
 
 ### Professional
 
