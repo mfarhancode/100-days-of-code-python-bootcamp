@@ -104,9 +104,9 @@ This repository contains my daily code and projects from **[100 Days of Code: Th
 * **Day 80:** [The Tragic Discovery of Handwashing: t-Tests & Distributions](./day_80_dr_semmelweis_analysis)
 * **Day 81:** [Predict House Prices](./day_81_multivariable_regression)
 
-### Professional
+### Professional Portfolio Projects
 
-* **Day 82:** ----
+* **Day 82:** [Text to Morse Code Converter](./day_82_text_to_morse_code_converter)
 
 * ...
 
