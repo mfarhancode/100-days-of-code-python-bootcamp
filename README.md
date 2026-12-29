@@ -107,6 +107,7 @@ This repository contains my daily code and projects from **[100 Days of Code: Th
 ### Professional Portfolio Projects
 
 * **Day 82:** [Text to Morse Code Converter](./day_82_text_to_morse_code_converter)
+* **Day 84:** [Tic Tac Toe Game](./day_84_tic_tac_toe_game)
 
 * ...
 
